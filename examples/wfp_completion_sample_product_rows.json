@@ -1,0 +1,207 @@
+{
+  "geographic_data": {
+    "@context": {
+      "GeographicData": "https://github.com/carbondirect/BOOST/schemas#GeographicData",
+      "accessRestrictions": "https://github.com/carbondirect/BOOST/schemas#accessRestrictions",
+      "accuracy": "https://github.com/carbondirect/BOOST/schemas#accuracy",
+      "administrativeRegion": "https://github.com/carbondirect/BOOST/schemas#administrativeRegion",
+      "coordinateSystem": "https://github.com/carbondirect/BOOST/schemas#coordinateSystem",
+      "dataType": "https://github.com/carbondirect/BOOST/schemas#dataType",
+      "description": "https://github.com/carbondirect/BOOST/schemas#description",
+      "elevationM": "https://github.com/carbondirect/BOOST/schemas#elevationM",
+      "geoJsonData": "https://github.com/carbondirect/BOOST/schemas#geoJsonData",
+      "geographicDataId": "https://github.com/carbondirect/BOOST/schemas#geographicDataId",
+      "id": "@id",
+      "lastUpdated": "https://github.com/carbondirect/BOOST/schemas#lastUpdated"
+    },
+    "@id": "https://test.rs.calpoly.io/boost/geo/GEO-WFP-PRJ-226",
+    "@type": "GeographicData",
+    "administrativeRegion": "Sacramento County, CA",
+    "coordinateSystem": "EPSG:4326",
+    "dataType": "supply_base_area",
+    "description": "Property boundary, APN SIMT-Q1 (WFP project 226)",
+    "geoJsonData": {
+      "coordinates": [
+        [
+          [
+            -121.044,
+            38.62
+          ],
+          [
+            -121.042,
+            38.62
+          ],
+          [
+            -121.042,
+            38.622
+          ],
+          [
+            -121.044,
+            38.622
+          ],
+          [
+            -121.044,
+            38.62
+          ]
+        ]
+      ],
+      "properties": {
+        "acresTreated": 10.0,
+        "name": "Test Property Q1"
+      },
+      "type": "Polygon"
+    },
+    "geographicDataId": "GEO-WFP-PRJ-226",
+    "lastUpdated": "2026-12-07T15:56:12Z"
+  },
+  "material": {
+    "@context": {
+      "Material": "https://github.com/carbondirect/BOOST/schemas#Material",
+      "applicableProcessingTypes": "https://github.com/carbondirect/BOOST/schemas#applicableProcessingTypes",
+      "carbonStorageRate": "https://github.com/carbondirect/BOOST/schemas#carbonStorageRate",
+      "defaultAssortmentTypes": "https://github.com/carbondirect/BOOST/schemas#defaultAssortmentTypes",
+      "density": "https://github.com/carbondirect/BOOST/schemas#density",
+      "energyContent": "https://github.com/carbondirect/BOOST/schemas#energyContent",
+      "id": "@id",
+      "lastUpdated": "https://github.com/carbondirect/BOOST/schemas#lastUpdated",
+      "materialCategory": "https://github.com/carbondirect/BOOST/schemas#materialCategory",
+      "materialName": "https://github.com/carbondirect/BOOST/schemas#materialName",
+      "materialTypeId": "https://github.com/carbondirect/BOOST/schemas#materialTypeId",
+      "standardMoistureContent": "https://github.com/carbondirect/BOOST/schemas#standardMoistureContent",
+      "standardQualityGrades": "https://github.com/carbondirect/BOOST/schemas#standardQualityGrades",
+      "typicalSpecies": "https://github.com/carbondirect/BOOST/schemas#typicalSpecies"
+    },
+    "@id": "https://test.rs.calpoly.io/boost/material/MAT-WFP-SOFTWOOD-BIOMASS",
+    "@type": "Material",
+    "applicablePlantParts": [
+      "trunk",
+      "branches",
+      "bark"
+    ],
+    "lastUpdated": "2026-12-07T15:56:12Z",
+    "materialCategory": "softwood",
+    "materialName": "Softwood biomass",
+    "materialTypeId": "MAT-WFP-SOFTWOOD-BIOMASS",
+    "typicalSpecies": [
+      "Pinus ponderosa"
+    ]
+  },
+  "organization": [
+    {
+      "@context": {
+        "Organization": "https://github.com/carbondirect/BOOST/schemas#Organization",
+        "certifications": "https://github.com/carbondirect/BOOST/schemas#certifications",
+        "contactEmail": "https://github.com/carbondirect/BOOST/schemas#contactEmail",
+        "contactPhone": "https://github.com/carbondirect/BOOST/schemas#contactPhone",
+        "establishedDate": "https://github.com/carbondirect/BOOST/schemas#establishedDate",
+        "id": "@id",
+        "lastUpdated": "https://github.com/carbondirect/BOOST/schemas#lastUpdated",
+        "operationalAreas": "https://github.com/carbondirect/BOOST/schemas#operationalAreas",
+        "organizationId": "https://github.com/carbondirect/BOOST/schemas#organizationId",
+        "organizationName": "https://github.com/carbondirect/BOOST/schemas#organizationName",
+        "organizationType": "https://github.com/carbondirect/BOOST/schemas#organizationType",
+        "primaryGeographicDataId": "https://github.com/carbondirect/BOOST/schemas#primaryGeographicDataId",
+        "taxId": "https://github.com/carbondirect/BOOST/schemas#taxId",
+        "website": "https://github.com/carbondirect/BOOST/schemas#website"
+      },
+      "@id": "https://test.rs.calpoly.io/boost/org/ORG-WFP-LO-08015350-1031-709D-6393-0A402D7F3AC4",
+      "@type": "Organization",
+      "lastUpdated": "2026-12-07T15:56:12Z",
+      "organizationId": "ORG-WFP-LO-08015350-1031-709D-6393-0A402D7F3AC4",
+      "organizationName": "Test Landowner",
+      "organizationType": "supplier",
+      "primaryGeographicDataId": "GEO-WFP-PRJ-226"
+    },
+    {
+      "@context": {
+        "Organization": "https://github.com/carbondirect/BOOST/schemas#Organization",
+        "certifications": "https://github.com/carbondirect/BOOST/schemas#certifications",
+        "contactEmail": "https://github.com/carbondirect/BOOST/schemas#contactEmail",
+        "contactPhone": "https://github.com/carbondirect/BOOST/schemas#contactPhone",
+        "establishedDate": "https://github.com/carbondirect/BOOST/schemas#establishedDate",
+        "id": "@id",
+        "lastUpdated": "https://github.com/carbondirect/BOOST/schemas#lastUpdated",
+        "operationalAreas": "https://github.com/carbondirect/BOOST/schemas#operationalAreas",
+        "organizationId": "https://github.com/carbondirect/BOOST/schemas#organizationId",
+        "organizationName": "https://github.com/carbondirect/BOOST/schemas#organizationName",
+        "organizationType": "https://github.com/carbondirect/BOOST/schemas#organizationType",
+        "primaryGeographicDataId": "https://github.com/carbondirect/BOOST/schemas#primaryGeographicDataId",
+        "taxId": "https://github.com/carbondirect/BOOST/schemas#taxId",
+        "website": "https://github.com/carbondirect/BOOST/schemas#website"
+      },
+      "@id": "https://test.rs.calpoly.io/boost/org/ORG-WFP-RPF-78412390-4011-705C-F3F2-A2EBF86BE4B4",
+      "@type": "Organization",
+      "lastUpdated": "2026-12-07T15:56:12Z",
+      "organizationId": "ORG-WFP-RPF-78412390-4011-705C-F3F2-A2EBF86BE4B4",
+      "organizationName": "Test Forestry",
+      "organizationType": "harvester"
+    }
+  ],
+  "traceable_unit": {
+    "@context": {
+      "TraceableUnit": "https://github.com/carbondirect/BOOST/schemas#TraceableUnit",
+      "alternativeFateMetrics": "https://github.com/carbondirect/BOOST/schemas#alternativeFateMetrics",
+      "attachedInformation": "https://github.com/carbondirect/BOOST/schemas#attachedInformation",
+      "childTraceableUnitIds": "https://github.com/carbondirect/BOOST/schemas#childTraceableUnitIds",
+      "createdTimestamp": "https://github.com/carbondirect/BOOST/schemas#createdTimestamp",
+      "currentGeographicDataId": "https://github.com/carbondirect/BOOST/schemas#currentGeographicDataId",
+      "currentStatus": "https://github.com/carbondirect/BOOST/schemas#currentStatus",
+      "harvestGeographicDataId": "https://github.com/carbondirect/BOOST/schemas#harvestGeographicDataId",
+      "harvesterId": "https://github.com/carbondirect/BOOST/schemas#harvesterId",
+      "id": "@id",
+      "identificationConfidence": "https://github.com/carbondirect/BOOST/schemas#identificationConfidence",
+      "identificationMethodId": "https://github.com/carbondirect/BOOST/schemas#identificationMethodId",
+      "isMultiSpecies": "https://github.com/carbondirect/BOOST/schemas#isMultiSpecies",
+      "lastUpdated": "https://github.com/carbondirect/BOOST/schemas#lastUpdated",
+      "materialTypeId": "https://github.com/carbondirect/BOOST/schemas#materialTypeId",
+      "mediaBreakFlags": "https://github.com/carbondirect/BOOST/schemas#mediaBreakFlags",
+      "methodReadinessLevel": "https://github.com/carbondirect/BOOST/schemas#methodReadinessLevel",
+      "operatorId": "https://github.com/carbondirect/BOOST/schemas#operatorId",
+      "parentTraceableUnitId": "https://github.com/carbondirect/BOOST/schemas#parentTraceableUnitId",
+      "physicalArrangement": "https://github.com/carbondirect/BOOST/schemas#physicalArrangement",
+      "processingHistory": "https://github.com/carbondirect/BOOST/schemas#processingHistory",
+      "productClassification": "https://github.com/carbondirect/BOOST/schemas#productClassification",
+      "qualityGrade": "https://github.com/carbondirect/BOOST/schemas#qualityGrade",
+      "secondaryIdentifiers": "https://github.com/carbondirect/BOOST/schemas#secondaryIdentifiers",
+      "sustainabilityCertification": "https://github.com/carbondirect/BOOST/schemas#sustainabilityCertification",
+      "totalVolumeM3": "https://github.com/carbondirect/BOOST/schemas#totalVolumeM3",
+      "traceableUnitId": "https://github.com/carbondirect/BOOST/schemas#traceableUnitId",
+      "uniqueIdentifier": "https://github.com/carbondirect/BOOST/schemas#uniqueIdentifier",
+      "unitType": "https://github.com/carbondirect/BOOST/schemas#unitType"
+    },
+    "@id": "https://test.rs.calpoly.io/boost/tru/TRU-WFP-PRJ-226-COMPLETION",
+    "@type": "TraceableUnit",
+    "attachedInformation": [
+      "wfp:project_id=226",
+      "wfp:start_date=2026-11-17",
+      "wfp:completion_date=2026-12-05",
+      "wfp:treatment=thinning;prescribed_fire;other:hand piles",
+      "wfp:acres_treated=10",
+      "wfp:geometry=property_boundary",
+      "wfp:biomass_removed=310 green_tons",
+      "wfp:biomass_by_product=Sawlog:200 ccf;Chips:12 truckloads;Other (hog fuel):3 bins",
+      "wfp:species=softwood;Pinus ponderosa",
+      "wfp:disposition=310 green_tons delivered_to Test Mill, Lincoln",
+      "wfp:funding_source=cfip;private",
+      "wfp:rpf_attestation=true;RPF SIMd79a8a;2026-12-07T15:56:12Z",
+      "wfp:submitted_by=rpf",
+      "wfp:volume_conversion=green_tons*1.13"
+    ],
+    "createdTimestamp": "2026-12-07T15:56:12Z",
+    "currentGeographicDataId": "GEO-WFP-PRJ-226",
+    "currentStatus": "delivered",
+    "harvestGeographicDataId": "GEO-WFP-PRJ-226",
+    "harvesterId": "ORG-WFP-RPF-78412390-4011-705C-F3F2-A2EBF86BE4B4",
+    "identificationConfidence": 85,
+    "identificationMethodId": "IM-WFP-PROJECT-RECORD",
+    "isMultiSpecies": false,
+    "lastUpdated": "2026-12-07T15:56:12Z",
+    "materialTypeId": "MAT-WFP-SOFTWOOD-BIOMASS",
+    "methodReadinessLevel": 5,
+    "productClassification": "biomass",
+    "totalVolumeM3": 350.3,
+    "traceableUnitId": "TRU-WFP-PRJ-226-COMPLETION",
+    "uniqueIdentifier": "WFP project 226, APN SIMT-Q1, completed-project record, attestation 2026-12-07T15:56:12Z",
+    "unitType": "volume_aggregation"
+  }
+}
